@@ -1,16 +1,15 @@
-## Hi there 👋
+👋 About Me
 
-<!--
-**mbilalmansoor/mbilalmansoor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔍 I like solving messy problems with clean logic and clear data.
 
-Here are some ideas to get you started:
+🧠 Obsessed with automation, forecasting, and turning chaos into something predictable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 I enjoy bridging business questions with technical solutions that actually get used.
+
+⚡ High-agency, low-drama — I move fast, learn fast, and adapt fast.
+
+🛠️ Tools I vibe with: Python, SQL, Power BI, Excel, and anything that cuts manual work.
+
+📈 Motivated by impact: saving time, removing guesswork, and improving decisions.
+
+🤝 Collaboration over ego — but I always bring strong opinions backed by data.
