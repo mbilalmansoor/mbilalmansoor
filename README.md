@@ -1,15 +1,17 @@
-👋 About Me
+**🔍 What I’m About**
+- I solve messy problems with clean logic and clear data.  
+- High-agency, low-drama — I move fast, learn fast, adapt fast.
 
-🔍 I like solving messy problems with clean logic and clear data.
+---
 
-🧠 Obsessed with automation, forecasting, and turning chaos into something predictable.
+**🛠️ What I Can Do**
+- Build automation, forecasts, and dashboards that remove guesswork.  
+- Turn chaotic datasets into simple, useful insights.  
+- Bridge business questions with technical solutions that actually get used.
 
-💡 I enjoy bridging business questions with technical solutions that actually get used.
+---
 
-⚡ High-agency, low-drama — I move fast, learn fast, and adapt fast.
-
-🛠️ Tools I vibe with: Python, SQL, Power BI, Excel, and anything that cuts manual work.
-
-📈 Motivated by impact: saving time, removing guesswork, and improving decisions.
-
-🤝 Collaboration over ego — but I always bring strong opinions backed by data.
+**⚡ What Drives Me**
+- Efficiency, clarity, and impact over noise.  
+- Curiosity, continuous learning, and making systems smarter.  
+- Collaboration over ego, but always backed by data.
